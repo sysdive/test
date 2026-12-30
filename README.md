@@ -1,2 +1,2 @@
-# graphrag-local
-GraphRAG version 1.2.0 patched with local Ollama &amp; Llama.cpp support
+# Test for repos
+Test version 1.0.0 .
